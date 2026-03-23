@@ -1,0 +1,101 @@
+[
+  {
+    "type": "ip",
+    "target": "192.168.1.2",
+    "rule_name": "ZeroDay_Block_192_168_1_2",
+    "timestamp": "2026-03-23T12:28:41.805935",
+    "reason": "High sev=0.84",
+    "severity": 0.836,
+    "latency_ms": 161.8
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.48",
+    "rule_name": "ZeroDay_Block_192_168_1_48",
+    "timestamp": "2026-03-23T12:28:41.972567",
+    "reason": "High sev=1.00",
+    "severity": 1.0,
+    "latency_ms": 155.25
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.19",
+    "rule_name": "ZeroDay_Block_192_168_1_19",
+    "timestamp": "2026-03-23T12:28:42.190351",
+    "reason": "High sev=0.96",
+    "severity": 0.9604,
+    "latency_ms": 215.83
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.16",
+    "rule_name": "ZeroDay_Block_192_168_1_16",
+    "timestamp": "2026-03-23T12:28:42.413159",
+    "reason": "High sev=0.79",
+    "severity": 0.7858,
+    "latency_ms": 202.55
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.20",
+    "rule_name": "ZeroDay_Block_192_168_1_20",
+    "timestamp": "2026-03-23T12:28:42.559248",
+    "reason": "High sev=0.90",
+    "severity": 0.901,
+    "latency_ms": 143.04
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.9",
+    "rule_name": "ZeroDay_Block_192_168_1_9",
+    "timestamp": "2026-03-23T12:28:42.712894",
+    "reason": "High sev=0.78",
+    "severity": 0.7821,
+    "latency_ms": 153.06
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.25",
+    "rule_name": "ZeroDay_Block_192_168_1_25",
+    "timestamp": "2026-03-23T12:28:42.860282",
+    "reason": "High sev=0.87",
+    "severity": 0.8696,
+    "latency_ms": 144.84
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.31",
+    "rule_name": "ZeroDay_Block_192_168_1_31",
+    "timestamp": "2026-03-23T12:28:42.992588",
+    "reason": "High sev=0.87",
+    "severity": 0.8715,
+    "latency_ms": 128.68
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.44",
+    "rule_name": "ZeroDay_Block_192_168_1_44",
+    "timestamp": "2026-03-23T12:28:43.155210",
+    "reason": "High sev=0.88",
+    "severity": 0.8808,
+    "latency_ms": 159.15
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.46",
+    "rule_name": "ZeroDay_Block_192_168_1_46",
+    "timestamp": "2026-03-23T12:28:43.323993",
+    "reason": "High sev=0.94",
+    "severity": 0.9357,
+    "latency_ms": 168.25
+  },
+  {
+    "type": "ip",
+    "target": "192.168.1.37",
+    "rule_name": "ZeroDay_Block_192_168_1_37",
+    "timestamp": "2026-03-23T12:28:43.519151",
+    "reason": "High sev=0.86",
+    "severity": 0.8593,
+    "latency_ms": 184.55
+  }
+]
